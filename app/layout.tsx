@@ -35,6 +35,9 @@ export default function RootLayout({
         )}
       >
         {children}
+        <footer className="bg-black p-4 text-center text-white">
+          <a className="text-sm underline" href="mailto:support@jot.rocks?subject=%5BBooking%20v2%5D%20App%20support">Booking app support</a>
+        </footer>
       </body>
     </html>
   );
